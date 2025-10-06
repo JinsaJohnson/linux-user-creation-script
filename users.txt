@@ -1,0 +1,28 @@
+# Sample User Input File for Testing
+# Format: username;group1,group2,group3
+# Lines starting with # are comments and will be ignored
+
+# Development Team - New Hires
+light;sudo,dev,www-data
+idimma;sudo
+mayowa;dev,www-data
+
+# DevOps Engineers
+alice;sudo,docker,dev
+bob;docker,dev
+
+# Frontend Developers  
+charlie;www-data,dev
+diana;www-data,dev
+
+# Backend Developers
+eve;dev,database
+frank;dev,database,api
+
+# Test cases with whitespace (should be handled properly)
+george ; sudo , dev , docker
+hannah;dev
+
+# QA Team
+iris;qa,dev
+jack;qa
